@@ -1,0 +1,105 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search",
+    "filter": "Filter",
+    "categories": "Categories",
+    "allCategories": "All Categories",
+    "price": "Price",
+    "currency": "USD"
+  },
+  "nav": {
+    "home": "Home",
+    "giftFinder": "Gift Finder",
+    "categories": "Categories",
+    "about": "About"
+  },
+  "home": {
+    "title": "Find the Perfect Gift",
+    "subtitle": "Discover amazing gift ideas for your loved ones",
+    "searchPlaceholder": "Search for gifts...",
+    "featured": "Featured Products",
+    "popularCategories": "Popular Categories",
+    "seeAll": "See All"
+  },
+  "product": {
+    "viewDetails": "View Details",
+    "buyNow": "Buy Now",
+    "description": "Description",
+    "relatedProducts": "Related Products",
+    "backToHome": "Back to Home"
+  },
+  "giftFinder": {
+    "title": "AI Gift Finder",
+    "subtitle": "Let AI help you find the perfect gift",
+    "recipient": "Who is the gift for?",
+    "recipientPlaceholder": "e.g., Mom, Best Friend, Colleague",
+    "occasion": "What's the occasion?",
+    "occasionPlaceholder": "e.g., Birthday, Christmas, Anniversary",
+    "budget": "What's your budget?",
+    "budgetPlaceholder": "e.g., $50-100, Under $50",
+    "interests": "What are their interests?",
+    "interestsPlaceholder": "e.g., Reading, Sports, Cooking",
+    "age": "What's their age range?",
+    "agePlaceholder": "e.g., 20-30, 40-50",
+    "relationship": "What's your relationship?",
+    "relationshipPlaceholder": "e.g., Family, Friend, Partner",
+    "submit": "Get Recommendations",
+    "recommendations": "Recommendations",
+    "error": "Failed to get recommendations. Please try again."
+  },
+  "admin": {
+    "login": "Login",
+    "logout": "Logout",
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "categories": "Categories",
+    "settings": "Settings",
+    "statistics": "Statistics",
+    "username": "Username",
+    "password": "Password",
+    "loginButton": "Sign In",
+    "totalProducts": "Total Products",
+    "totalClicks": "Total Clicks",
+    "totalCategories": "Total Categories",
+    "recentClicks": "Recent Clicks",
+    "topProducts": "Top Products by Clicks",
+    "addProduct": "Add Product",
+    "editProduct": "Edit Product",
+    "deleteProduct": "Delete Product",
+    "productTitle": "Product Title",
+    "productDescription": "Product Description",
+    "imageUrl": "Image URL",
+    "affiliateLink": "Affiliate Link",
+    "selectCategories": "Select Categories",
+    "addCategory": "Add Category",
+    "editCategory": "Edit Category",
+    "deleteCategory": "Delete Category",
+    "categoryName": "Category Name",
+    "categorySlug": "Slug",
+    "categoryDescription": "Description",
+    "parentCategory": "Parent Category",
+    "noParent": "No Parent (Top Level)",
+    "claudeApiKey": "Claude API Key",
+    "saveSettings": "Save Settings",
+    "changePassword": "Change Password",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm Password"
+  },
+  "meta": {
+    "home": {
+      "title": "Gift Recommendations - Find the Perfect Gift",
+      "description": "Discover amazing gift ideas for any occasion. Browse our curated selection of gifts or use our AI-powered gift finder."
+    },
+    "giftFinder": {
+      "title": "AI Gift Finder - Personalized Gift Recommendations",
+      "description": "Let our AI help you find the perfect gift based on recipient interests, budget, and occasion."
+    }
+  }
+}

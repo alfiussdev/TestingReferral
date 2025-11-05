@@ -1,0 +1,105 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "add": "Añadir",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "categories": "Categorías",
+    "allCategories": "Todas las Categorías",
+    "price": "Precio",
+    "currency": "USD"
+  },
+  "nav": {
+    "home": "Inicio",
+    "giftFinder": "Busca Regalos",
+    "categories": "Categorías",
+    "about": "Acerca de"
+  },
+  "home": {
+    "title": "Encuentra el Regalo Perfecto",
+    "subtitle": "Descubre increíbles ideas de regalo para tus seres queridos",
+    "searchPlaceholder": "Buscar regalos...",
+    "featured": "Productos Destacados",
+    "popularCategories": "Categorías Populares",
+    "seeAll": "Ver Todos"
+  },
+  "product": {
+    "viewDetails": "Ver Detalles",
+    "buyNow": "Comprar Ahora",
+    "description": "Descripción",
+    "relatedProducts": "Productos Relacionados",
+    "backToHome": "Volver al Inicio"
+  },
+  "giftFinder": {
+    "title": "Buscador de Regalos IA",
+    "subtitle": "Deja que la IA te ayude a encontrar el regalo perfecto",
+    "recipient": "¿Para quién es el regalo?",
+    "recipientPlaceholder": "ej., Mamá, Mejor Amigo, Compañero",
+    "occasion": "¿Cuál es la ocasión?",
+    "occasionPlaceholder": "ej., Cumpleaños, Navidad, Aniversario",
+    "budget": "¿Cuál es tu presupuesto?",
+    "budgetPlaceholder": "ej., $50-100, Menos de $50",
+    "interests": "¿Cuáles son sus intereses?",
+    "interestsPlaceholder": "ej., Lectura, Deportes, Cocina",
+    "age": "¿Cuál es su rango de edad?",
+    "agePlaceholder": "ej., 20-30, 40-50",
+    "relationship": "¿Cuál es tu relación?",
+    "relationshipPlaceholder": "ej., Familia, Amigo, Pareja",
+    "submit": "Obtener Recomendaciones",
+    "recommendations": "Recomendaciones",
+    "error": "No se pudieron obtener recomendaciones. Por favor, inténtalo de nuevo."
+  },
+  "admin": {
+    "login": "Iniciar Sesión",
+    "logout": "Cerrar Sesión",
+    "dashboard": "Panel",
+    "products": "Productos",
+    "categories": "Categorías",
+    "settings": "Configuración",
+    "statistics": "Estadísticas",
+    "username": "Usuario",
+    "password": "Contraseña",
+    "loginButton": "Iniciar Sesión",
+    "totalProducts": "Total de Productos",
+    "totalClicks": "Total de Clics",
+    "totalCategories": "Total de Categorías",
+    "recentClicks": "Clics Recientes",
+    "topProducts": "Productos Más Populares",
+    "addProduct": "Añadir Producto",
+    "editProduct": "Editar Producto",
+    "deleteProduct": "Eliminar Producto",
+    "productTitle": "Título del Producto",
+    "productDescription": "Descripción del Producto",
+    "imageUrl": "URL de Imagen",
+    "affiliateLink": "Enlace de Afiliado",
+    "selectCategories": "Seleccionar Categorías",
+    "addCategory": "Añadir Categoría",
+    "editCategory": "Editar Categoría",
+    "deleteCategory": "Eliminar Categoría",
+    "categoryName": "Nombre de Categoría",
+    "categorySlug": "Slug",
+    "categoryDescription": "Descripción",
+    "parentCategory": "Categoría Padre",
+    "noParent": "Sin Padre (Nivel Superior)",
+    "claudeApiKey": "Clave API de Claude",
+    "saveSettings": "Guardar Configuración",
+    "changePassword": "Cambiar Contraseña",
+    "newPassword": "Nueva Contraseña",
+    "confirmPassword": "Confirmar Contraseña"
+  },
+  "meta": {
+    "home": {
+      "title": "Recomendaciones de Regalos - Encuentra el Regalo Perfecto",
+      "description": "Descubre increíbles ideas de regalo para cualquier ocasión. Explora nuestra selección curada de regalos o usa nuestro buscador de regalos con IA."
+    },
+    "giftFinder": {
+      "title": "Buscador de Regalos IA - Recomendaciones Personalizadas",
+      "description": "Deja que nuestra IA te ayude a encontrar el regalo perfecto basándose en los intereses del destinatario, presupuesto y ocasión."
+    }
+  }
+}
